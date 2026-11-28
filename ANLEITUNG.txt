@@ -1,0 +1,28 @@
+NEXUS RESCUE CHECK 2.0 – Desktop
+================================
+
+1. ZIP vollständig entpacken, am besten in einen neuen Ordner.
+2. Keine parallelen Prüfungen derselben Dateien erforderlich.
+3. START_NEXUS.bat doppelklicken. Python 3 mit Tkinter erforderlich.
+   Wenn Pillow fehlt, kannst du die Installation bestätigen.
+   Ist Pillow bereits vorhanden, kannst du nexus_rescue_gui.pyw auch direkt öffnen
+   (bei korrekt eingerichtetem Python-Dateityp).
+4. Quellordner auswählen und Berichtsordner außerhalb der Quelle festlegen.
+   Nur exportierte Dateien prüfen, nicht beschädigte Originaldatenträger.
+5. Prüfung starten oder Datei > Vorhandenen Bericht öffnen und die
+   zusammenfassung.txt eines vorherigen Laufs auswählen. Kein neuer Scan nötig.
+6. Berichtsordner öffnen: CSV-Inventar, Auffälligkeiten, Duplikate, Zusammenfassung.
+
+Abbrechen: Der laufende Arbeitsschritt wird kontrolliert beendet; ein Teilbericht
+wird gespeichert. Während der Dekodierung eines großen Bilds kann dies dauern.
+Keine Quelldateien werden gelöscht, verschoben, sortiert oder verändert.
+Berichte werden außerhalb der Quelle in einem neuen Zeitstempelordner gespeichert.
+Keine Netzwerkverbindung für die Prüfung erforderlich.
+Bilder: Verifikation und Dekodierung durch Pillow, EXIF soweit verfügbar.
+Lesbarkeit bedeutet keine Garantie für visuelle Integrität. Andere Dateien werden
+nur gelesen und gehasht, nicht inhaltlich validiert. Duplikate sind bytegleich.
+
+OPTIONAL: EXE_ERSTELLEN.bat auf Windows ausführen. Erstellt lokal mit PyInstaller
+ eine eigenständige EXE in dist. Dieser Build wurde hier nicht unter Windows getestet.
+Die EXE ist nicht digital signiert; Windows kann deshalb einen Warnhinweis anzeigen.
+Das ZIP enthält keine fertig kompilierte EXE. Der normale Starter genügt.
